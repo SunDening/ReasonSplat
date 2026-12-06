@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+
+# Third-party source trees and model weights
+vendor/
+submodules/
+ckpts/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Datasets, outputs, and logs
+data/
+datasets/
+outputs/
+logs/
+wandb/
+*.log
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

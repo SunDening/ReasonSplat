@@ -1,0 +1,27 @@
+model:
+  eval: true
+  init_points: 100000
+  mask_subdir: sam
+opt:
+  densify_grad_threshold: 3.5e-4
+  random_background: true
+  random_background_features: true
+  inst2d_lambda: 0.1
+  var_lambda: 0.5
+cluster:
+  enabled: true
+  min_size: 32
+  min_samples: 16
+lang:
+  enabled: true
+  model: masqclip
+  topk: 5
+  levels: 3 # 0 for using full image with masqclip
+  ratio: 0.3
+  dynamic_ratio: true
+# VLM/LLM reasoning (spatial baseline eval)
+# reasoning:
+#   vlm_provider: kimi       # "kimi", "qwen", "qwen3.8-flash", or "deepseek-flash"
+#   vlm_fusion: false         # use both Kimi + Qwen and merge catalogs
+#   llm_provider: deepseek    # any registered LLM provider
+#   llm_enabled: false
