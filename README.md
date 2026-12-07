@@ -19,8 +19,9 @@ ReasonSplat 是 **ReasonSplat 论文的开源实现**，面向匿名空间指代
 评测基准 ReferDesc 不随代码仓库分发，可通过以下网盘分享获取：
 
 - 文件：`ReferDesc.zip`
-- 链接：[https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd](https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd)
+- 百度网盘：[https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd](https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd)
 - 提取码：`pubd`
+- 谷歌网盘：[https://drive.google.com/file/d/1jaVqZyySl15WvEnZUVmVkxH9zmRLvepu/view?usp=sharing](https://drive.google.com/file/d/1jaVqZyySl15WvEnZUVmVkxH9zmRLvepu/view?usp=sharing)
 
 详细的数据布局和评测命令见 [ReferDesc 评测基准](#referdesc-评测基准)。
 
@@ -242,8 +243,9 @@ uv run python demo.py "$RUN_DIR" \
 ReferDesc 是本项目使用的匿名空间指代分割评测基准，**不随代码仓库分发**。请通过以下网盘分享获取：
 
 - 文件：`ReferDesc.zip`
-- 链接：[https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd](https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd)
+- 百度网盘：[https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd](https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd)
 - 提取码：`pubd`
+- 谷歌网盘：[https://drive.google.com/file/d/1jaVqZyySl15WvEnZUVmVkxH9zmRLvepu/view?usp=sharing](https://drive.google.com/file/d/1jaVqZyySl15WvEnZUVmVkxH9zmRLvepu/view?usp=sharing)
 
 下载后解压到独立的数据目录，并按脚本约定与场景数据对齐。
 

@@ -19,8 +19,9 @@ The core implementation lives in [`reasonsplat/`](./reasonsplat); the spatial re
 The ReferDesc evaluation benchmark is not distributed with this code repository. It can be obtained from the following cloud drive share:
 
 - File: `ReferDesc.zip`
-- Link: [https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd](https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd)
+- Baidu Netdisk: [https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd](https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd)
 - Access code: `pubd`
+- Google Drive: [https://drive.google.com/file/d/1jaVqZyySl15WvEnZUVmVkxH9zmRLvepu/view?usp=sharing](https://drive.google.com/file/d/1jaVqZyySl15WvEnZUVmVkxH9zmRLvepu/view?usp=sharing)
 
 For the detailed data layout and evaluation commands, see [ReferDesc Benchmark](#referdesc-benchmark).
 
@@ -242,8 +243,9 @@ uv run python demo.py "$RUN_DIR" \
 ReferDesc is the anonymous spatial referring segmentation benchmark used in this project and is **not distributed with the code repository**. Please obtain it from the following cloud drive share:
 
 - File: `ReferDesc.zip`
-- Link: [https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd](https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd)
+- Baidu Netdisk: [https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd](https://pan.baidu.com/s/1xYIunwa8rBrZMsk3p8Zekg?pwd=pubd)
 - Access code: `pubd`
+- Google Drive: [https://drive.google.com/file/d/1jaVqZyySl15WvEnZUVmVkxH9zmRLvepu/view?usp=sharing](https://drive.google.com/file/d/1jaVqZyySl15WvEnZUVmVkxH9zmRLvepu/view?usp=sharing)
 
 After downloading, extract it to a separate data directory and align it with the scene data as required by the scripts.
 
