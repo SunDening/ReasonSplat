@@ -37,7 +37,7 @@ ReasonSplat 的方法框架与具体 VLM/LLM 实现解耦。其推理流程为�
 
 其中 VLM 和 LLM 是框架中可替换的语义感知与关系推理组件。当前实现支持 Kimi、Qwen/DashScope 和 DeepSeek 等 OpenAI-compatible 模型协议，并支持图片中列出的多模态/文本模型调用方式。更换具体模型或其服务提供方，只会在一定范围内影响物体目录完整性和空间关系推理质量，进而影响最终分割精度，不会改变 ReasonSplat 的方法框架、SSG 结构或基于 3DGS 的分割流程。后续可按需扩展其他模型协议，无需重新设计整体方法。
 
-本项目的训练、3DGS 重建和基础工具链部分借鉴了 [OpenSplat3D](https://github.com/VisualComputingInstitute/opensplat3d) 的开源实现；ReasonSplat 的主要设计与贡献集中在推理阶段。在此向 OpenSplat3D 的作者和贡献者致以诚挚感谢。
+ReasonSplat 方法本身无需训练，其设计与贡献集中在推理阶段。需要训练的是前置部分，即开放词汇语义特征场与 3DGS 重建：本项目的这部分前置训练默认参考 [OpenSplat3D](https://github.com/VisualComputingInstitute/opensplat3d) 的开源实现，在此向 OpenSplat3D 的作者和贡献者致以诚挚感谢；该前置训练也可替换为其他类似的开放词汇分割/特征场训练方法，不影响 ReasonSplat 的推理框架。
 
 ## 环境配置
 
