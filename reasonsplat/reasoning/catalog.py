@@ -281,10 +281,6 @@ Rules:
   and any humans.
 - Output ONLY a comma-separated list — no numbering, no other text.
 
-Example:
-  rubber duck with red hat, rubber duck with black shoes, green apple,
-  wooden chair, ceramic mug, old camera
-
 Objects:"""
 
 

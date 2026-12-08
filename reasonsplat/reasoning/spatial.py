@@ -116,13 +116,6 @@ def llm_reason(
         "  - Never say \"not found\" or \"UNCLEAR\". Always pick the best match.\n\n"
         "Output ONLY the exact category name — no explanation, no punctuation, "
         "no other text.\n\n"
-        "Examples:\n"
-        "  Query: the object between the plate and the bear\n"
-        "  Answer: coffee mug\n\n"
-        "  Query: the red fruit on the cookbook\n"
-        "  Answer: green apple\n\n"
-        "  Query: the thing next to the kettle\n"
-        "  Answer: tea cup\n\n"
         "Each query is independent."
     )
 
@@ -205,13 +198,6 @@ def llm_reason_multi(
         "  - Never say \"not found\" or \"UNCLEAR\". Always pick the best match.\n\n"
         "Output ONLY the exact category name — no explanation, no punctuation, "
         "no other text.\n\n"
-        "Examples:\n"
-        "  Query: the object between the plate and the bear\n"
-        "  Answer: coffee mug\n\n"
-        "  Query: the red fruit on the cookbook\n"
-        "  Answer: green apple\n\n"
-        "  Query: the thing next to the kettle\n"
-        "  Answer: tea cup\n\n"
         "Each query is independent."
     )
 
